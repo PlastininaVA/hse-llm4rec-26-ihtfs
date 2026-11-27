@@ -1,8 +1,9 @@
 # Does Response-Format Handling Change Qwen Reranking of a Fixed FAR-Trans Candidate Pool?
 
-**Student:** Plastinina Valentina | **Team:** IHTFS | **Date:** 2026-11-27
+**Student:** Valentina Aleksandrovna Plastinina | **Team:** IHTFS | **Date:** 2026-11-27
 **Assignment:** Project Session 3 / Homework 3 — Test Your Project Idea (Ranker track)
-**Repository:** github.com/evevseev/hse-llm4rec-26-ihtfs
+**Repository:** github.com/PlastininaVA/hse-llm4rec-26-ihtfs
+**Experiment commit:** `84090fc` (branch `main`, `session3/`)
 **Experiment code/commit:** workspace `far-trans-hw3` (local), inference notebook `src/hw3_inference.ipynb`
 
 ## Abstract

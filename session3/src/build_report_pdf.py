@@ -272,6 +272,15 @@ story.append(B("<b>Next.</b> Repeat on the larger warm cohort before the final "
                "benchmark and confirm the parser-robustness result; optionally "
                "test whether a stricter JSON prompt reduces the 14 fallbacks. "
                "No improvement claim is made."))
+story.append(B("<b>Repository coordination.</b> The team\u2019s \u201cshared\u201d "
+               "repository is currently a member\u2019s personal repository "
+               "(evevseev/hse-llm4rec-26-ihtfs); I requested collaborator access "
+               "there. For now each member works locally and in their own "
+               "repository; this session\u2019s code and results live in my "
+               "personal repository (PlastininaVA/hse-llm4rec-26-ihtfs, commit "
+               "84090fc) and will be merged into the shared repository once "
+               "access is granted. The README team list has been updated to "
+               "include all members."))
 
 story.append(H("6. AI Usage Disclosure"))
 story.append(P(

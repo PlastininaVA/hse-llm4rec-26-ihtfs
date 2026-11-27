@@ -181,6 +181,14 @@ pretrained knowledge; no external retrieval was used.
 the parser-robustness result; optionally test whether a stricter JSON prompt
 reduces the 14 fallbacks. No improvement claim is made.
 
+**Repository coordination.** The team's "shared" repository is currently a member's
+personal repository (`evevseev/hse-llm4rec-26-ihtfs`); I requested collaborator
+access there. For now each member works locally and in their own repository; this
+session's code and results live in my personal repository
+(`PlastininaVA/hse-llm4rec-26-ihtfs`, commit `84090fc`) and will be merged into the
+shared repository once access is granted. The README team list has been updated to
+include all members.
+
 ## 6. AI Usage Disclosure
 
 I used the Nessy CLI coding agent for data setup, pool/preprocessing reuse, the

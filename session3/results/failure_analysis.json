@@ -1,0 +1,22 @@
+{
+  "qwen_fixed": {
+    "accepted": 86,
+    "rrf_fallback": 14,
+    "reasons": {
+      "null": 86,
+      "out_of_pool_alias": 5,
+      "invalid_count": 9
+    }
+  },
+  "qwen_strict": {
+    "accepted": 0,
+    "rrf_fallback": 100,
+    "reasons": {
+      "invalid_json": 100
+    }
+  },
+  "coverage_in_pool": {
+    "nonempty_truth_users": 11,
+    "mean_fraction_relevant_in_pool": 0.6818181818181818
+  }
+}

@@ -6,6 +6,7 @@ HSE coursework (2026), LLM4Rec: AI-Assisted Recommender Systems.
 
 - Roman Dmitrievich Zenin
 - Evgeny Vasilyevich Evseev
+- Valentina Aleksandrovna Plastinina
 
 ## Research question
 
